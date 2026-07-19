@@ -65,6 +65,29 @@
   <!-- Milestone messages -->
   <p id="message">Your coffee-making journey starts now!</p>
 
-  
+  <script>
+    // Get coffee button by Id
+    const coffeeButton = document.getElementById("coffeeButton");
+
+    // Get counter by Id
+    const counterDisplay = document.getElementById("counter");
+
+    // Get message by Id
+    const messageDisplay = document.getElementById("message");
+
+    // This variable stores the total number of clicks
+    let clickCount = 0;
+
+    // The event listener watches for clicks on the coffee button
+    coffeeButton.addEventListener("click", function() {
+      // Adds one to the click counter every time the button is clicked
+      clickCount++;
+
+      // Updates the number shown on the webpage.
+      counterDisplay.textContent = clickCount;
+
+     
+    });
+  </script>
 </body>
 </html>
