@@ -86,7 +86,45 @@
       // Updates the number shown on the webpage.
       counterDisplay.textContent = clickCount;
 
-     
+      // Displays a message and changes the background at 100 clicks
+      if (clickCount === 100) {
+        messageDisplay.textContent =
+          "You made 100 coffees! You win; maybe take a break!";
+        document.body.style.backgroundColor = "#ffd700";
+      }
+
+      // Displays a different message at 50 clicks.
+      else if (clickCount === 50) {
+        messageDisplay.textContent =
+          "Are you still making coffee? That is a lot of caffeine!";
+        document.body.style.backgroundColor = "#d8bfd8";
+      }
+
+      // Displays a different message at 25 clicks.
+      else if (clickCount === 25) {
+        messageDisplay.textContent =
+          "Wow, 25 coffees! The cafe is busy!";
+        document.body.style.backgroundColor = "#ffcc99";
+      }
+
+      // Displays the first milestone message at 10 clicks.
+      else if (clickCount === 10) {
+        messageDisplay.textContent =
+          "You’re just getting started. Keep brewing!";
+        document.body.style.backgroundColor = "#fff4b3";
+      }
+
+      // Shows an additional message after the user passes 100 clicks.
+      else if (clickCount > 100) {
+        messageDisplay.textContent =
+          "Bonus coffee! You have already completed the challenge.";
+      }
+
+      // Shows a regular progress message between milestones.
+      else {
+        messageDisplay.textContent =
+          "Keep clicking! Your next coffee milestone is coming.";
+      }
     });
   </script>
 </body>
