@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Mike's Coffee Clicker</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background-color: #f5e6d3;
+      margin-top: 80px;
+      transition: background-color 0.5s;
+    }
+
+    h1 {
+      color: #5c3317;
+    }
+
+    #coffeeButton {
+      font-size: 80px;
+      padding: 20px 30px;
+      border: none;
+      border-radius: 20px;
+      background-color: white;
+      cursor: pointer;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    #coffeeButton:hover {
+      transform: scale(1.05);
+    }
+
+    #coffeeButton:active {
+      transform: scale(0.95);
+    }
+
+    #counter {
+      font-size: 32px;
+      font-weight: bold;
+      color: #5c3317;
+    }
+
+    #message {
+      font-size: 22px;
+      min-height: 30px;
+      color: #7b4b2a;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Mike's Coffee Clicker</h1>
+
+  <p>Click the coffee cup to make more coffee!</p>
+
+  <!-- This button is clicked by the user. -->
+  <button id="coffeeButton"></button>
+
+  <!-- Displays the number of clicks. -->
+  <p>Number of coffees: <span id="counter">0</span></p>
+
+  <!-- Milestone messages -->
+  <p id="message">Your coffee-making journey starts now!</p>
+
+  
+</body>
+</html>
